@@ -98,10 +98,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_onnxruntime
-      sha256: "8695ccc5e3262c19d78a35c1184b86932a703963d56e929710b3d746fe4d2036"
+      sha256: "616f0e296840edb63278c647baf4475232d21cba45478ff26348e474f3f6a913"
       url: "https://pub.dev"
     source: hosted
-    version: "1.6.2"
+    version: "1.8.0"
   flutter_test:
     dependency: "direct dev"
     description: flutter
